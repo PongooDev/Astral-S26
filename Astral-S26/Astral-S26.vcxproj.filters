@@ -117,6 +117,9 @@
     <ClInclude Include="Pawn.h">
       <Filter>Hooks</Filter>
     </ClInclude>
+    <ClInclude Include="PossibleLoot.h">
+      <Filter>Resources</Filter>
+    </ClInclude>
   </ItemGroup>
   <ItemGroup>
     <ClCompile Include="dllmain.cpp">

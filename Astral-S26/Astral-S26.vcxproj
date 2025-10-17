@@ -158,6 +158,7 @@
     <ClInclude Include="Net.h" />
     <ClInclude Include="NetDriver.h" />
     <ClInclude Include="Pawn.h" />
+    <ClInclude Include="PossibleLoot.h" />
     <ClInclude Include="Replication.h" />
     <ClInclude Include="SDK\PropertyFixup.hpp" />
     <ClInclude Include="SDK\SDK.hpp" />

@@ -40,6 +40,8 @@ namespace Pawn {
 
 		PickUp->bPickedUp = true;
 		PickUp->OnRep_bPickedUp();
+
+		FortInventory::GiveItem((AFortPlayerController*)Pawn->Controller, PickUp->PrimaryPickupItemEntry.ItemDefinition, PickUp->PrimaryPickupItemEntry.Count, PickUp->PrimaryPickupItemEntry.LoadedAmmo, false);
 	}
 
 	__int64 (*CompletePickupAnimationOG)(AFortPickup* Pickup);

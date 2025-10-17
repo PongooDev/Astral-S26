@@ -1,5 +1,6 @@
 #pragma once
 #include "framework.h"
+#include "Looting.h"
 #include "Iris.h"
 
 namespace BuildingContainer {
@@ -21,6 +22,11 @@ namespace BuildingContainer {
 		if (TierGroup == ConvFName(L"Loot_AthenaFloorLoot") || TierGroup == ConvFName(L"Loot_AthenaFloorLoot_Warmup"))
 		{
 			PickupSourceTypeFlags = EFortPickupSourceTypeFlag::FloorLoot;
+		}
+
+		for (FFortItemEntry ItemEntry : Looting::PickLootDrops(TierGroup)) {
+			AFortPickup* Pickup = SpawnPickup(ItemEntry, Location, PickupSourceTypeFlags);
+			ForceNetUpdateAndReplicate(Pickup, true, true);
 		}
 
 		Container->bAlreadySearched = true;
